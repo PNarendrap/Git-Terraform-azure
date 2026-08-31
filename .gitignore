@@ -1,0 +1,8 @@
+ .terraform.lock.hcl
+        .terraform/
+        creds.md
+        terraform.tfstate*
+       *.tfstate
+       *.tfstate.*
+       terraform.tfstate
+        terraform.tfstate.backup
